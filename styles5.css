@@ -1,0 +1,300 @@
+body {
+    margin: 0;
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.logo {
+    font-weight: 900;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.logo1 {
+    margin-left: 40px;
+}
+
+.links {
+    margin-left: 70px;
+    color: white;
+}
+
+.links:hover {
+    cursor: pointer;
+}
+
+.contact {
+    margin-left: 50px;
+    margin-right: 30px;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 130px;
+    height: 40px;
+    color: white;
+    border: transparent;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    position: fixed;
+    background: black;
+    width: 100%;
+    z-index: 1;
+}
+
+.contenido {
+    padding-top: 180px;
+    background: linear-gradient(#000000,#1b0e01b4);
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.informacion {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.primertitulo {
+    font-size: 32px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.mapa {
+    margin-top: 40px;
+}
+
+
+
+.comunicacion1 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+
+.filasociales {
+    display: flex;
+    gap: 20px;
+}
+
+.circle-form-icon2 {
+    border-radius: 50%;
+    background: white;
+    padding: 12px;
+}
+
+.numero_telefonico {
+    display: flex;
+    margin-top: 40px;
+}
+
+.direccion {
+    display: flex;
+    margin-top: 30px;
+}
+
+.separacion {
+    width: 3px;
+    height: 120px;
+    background: white;
+}
+
+.mensajede_ubicacion {
+    width: 221px;
+}
+
+.imagenesde_comunicacion {
+    margin-top: 10px;
+    padding-right: 20px;
+}
+
+.section2 {
+    background: #1C140F;
+    margin-top: 100px;
+    margin-right: -100px;
+    margin-left: -100px;
+    margin-bottom: 100px;
+}
+
+.cuentacrear {
+    margin-top: -140px;
+    margin-bottom: -105px;
+}
+
+.bienvenida {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+
+.linea1 {
+    transform: translate(220px, -0px);
+}
+
+.primer_formulario {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.segundo_formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario2 {
+    background: #4F4F4F;
+    display: flex;
+    gap: 60px;
+    border-radius: 10px;
+}
+
+.color {
+    color: #4F4F4F;
+}
+
+.tamaño1 {
+    width: 350px;
+    background: 4F4F4F;
+}
+
+.tamaño2 {
+    width: 725px;
+}
+
+.tamaño3 {
+    height: 300px;
+}
+
+.listo {
+    margin-left: 585px;
+    margin-top: 50px;
+    width: 160px;
+    height: 50px;
+    color: white;
+    background: #DC7000;
+    border: transparent;
+    border-radius: 8px;
+}
+
+.section6 {
+    padding-top: 80px;
+    padding-bottom: 200px;
+}
+
+.h1 {
+    padding-bottom: 70px;
+    width: 461px;
+}
+
+.sextotitulo {
+    font-size: 25px;
+}
+
+.i1 {
+    display: flex;
+    gap: 90px;
+    border-radius: 15px;
+    padding-top: 20px;
+    padding-bottom: 60px;
+    background: rgba(37, 31, 31, 0.623);
+    width: 1050px;
+    height: 100px;
+}
+
+.sextotitulo1 {
+    width: 450px;
+    height: 50px;
+    margin-left: 50px;
+}
+
+.septimotitulo {
+    font-size: 28px;
+}
+
+.formulario1 {
+    padding-top: 50px;
+    padding-left: 25px;
+}
+
+.formulario {
+    background: white;
+    display: flex;
+    gap: 60px;
+    border-radius: 10px;
+}
+
+.email {
+    background: transparent;
+    border: transparent;
+    width: 170px;
+    margin-left: 10px;
+}
+
+.email:focus {
+    outline-width: 0;
+}
+
+.continue {
+    border: transparent;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 110px;
+    height: 30px;
+    color: white;
+}
+
+.footer {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a10 {
+    padding-top: 20px;
+    width: 300px;
+}
+
+.a11 {
+    width: 150px;
+    height: 150px;
+}
+
+.a12 {
+    width: 300px;
+    height: 150px;
+}
+
+.small-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.circle-form-icon {
+    border-radius: 50%;
+    background: white;
+    padding: 16px;
+}
+
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.abajo {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    gap: 20px;
+    padding-top: 90px;
+}

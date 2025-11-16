@@ -1,0 +1,394 @@
+body {
+    margin: 0;
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.logo {
+    font-weight: 900;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.logo1 {
+    margin-left: 40px;
+}
+
+.links {
+    margin-left: 70px;
+    color: white;
+}
+
+.links:hover {
+    cursor: pointer;
+}
+
+.contact {
+    margin-left: 50px;
+    margin-right: 30px;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 130px;
+    height: 40px;
+    color: white;
+    border: transparent;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    position: fixed;
+    background: black;
+    width: 100%;
+    z-index: 1;
+}
+
+.contenido {
+    padding-top: 180px;
+    background: linear-gradient(#000000,#1b0e01b4);
+}
+
+.section {
+    padding-bottom: 200px;
+}
+
+.informacion {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.primertitulo {
+    font-size: 32px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.rectangle252 {
+    padding-top: 30px;
+    padding-bottom: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.rectangle2522 {
+    padding-top: 35px;
+    padding-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    background: #1C140F;
+    width: 830px;
+    padding-left: 130px;
+    padding-right: 130px;
+}
+
+.posicion {
+    margin-top: 50px;
+}
+
+.numerode_clientes {
+    margin-top: 30px;
+}
+
+.separacion {
+    width: 3px;
+    height: 180px;
+    background: white;
+}
+
+.section2 {
+    padding-bottom: 200px;
+    padding-left: 60px;
+    display: flex;
+}
+
+.informacion-delvideo {
+    margin-left: 55px;
+    margin-top: -25px;
+    width: 350px;
+}
+
+.segundotitulo {
+    font-size: 32px;
+}
+
+.texto1 {
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: 40px;
+}
+
+.lista {
+    margin-top: 22px;
+}
+
+.section3 {
+    padding-bottom: 220px;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+.todosobre_eljuego {
+    width: 450px;
+    margin-top: -24px;
+}
+
+.infor_delcontenido {
+    margin-bottom: 60px;
+    margin-top: 50px;
+}
+
+.mas_infor {
+    margin-top: 40px;
+    width: 136px;
+    height: 40px;
+    color: white;
+    background: #DC7000;
+    border: transparent;
+}
+
+.section4 {
+    background: #1C140F;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.reseñas {
+    display: flex;
+    justify-content: center;
+}
+
+.reseña_titulo {
+    width: 450px;
+    text-align: center;
+    font-size: 32px;
+}
+
+.algunaspalabras_alareseña {
+    width: 500px;
+    text-align: center;
+}
+
+.cuadro_dereseñas {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin-top: 70px;
+}
+
+.cajapara_lasreseñas {
+    width: 290px;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 210px;
+    background: #0F0901;
+    border-radius: 10px;
+}
+
+.elusuario {
+    display: flex;
+}
+
+.fotode_perfil {
+    margin-top: 16px;
+}
+
+.nombrede_usuario {
+    margin-left: 20px;
+}
+
+.apellido {
+    margin-top: -18px;
+    font-size: 13px;
+}
+
+.calificacion {
+    margin-left: 60px;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+.calificacion1 {
+    margin-left: 85px;
+}
+
+.loscomentarios_delagente {
+    font-size: 14px;
+}
+
+.capsulacorp {
+    display: flex;
+    justify-content: space-between;
+    width: 110px;
+    margin-top: 90px;
+    margin-left: 100px;
+}
+
+.numerode_paginas {
+    width: 14px;
+    height: 14px;
+    border-radius: 50px;
+    background: white;
+}
+
+.naranja {
+    width: 38px;
+    background: #DC7000;
+}
+
+.gegefeefef {
+    display: flex;
+    justify-content: space-between;
+}
+
+.flechas {
+    display: flex;
+    gap: 20px;
+    margin-right: 200px;
+    margin-top: 70px;
+}
+
+.sin_nada {
+    background: #1C140F;
+    border-color: #DC7000;
+    border-width: 3px;
+    color: #DC7000;
+}
+
+.con_naranja {
+    background: #DC7000;
+    border-color: transparent;
+    color: white;
+}
+
+.tonode_flecha {
+    font-size: 32px;
+    padding: 12px;
+    margin-left: 5px;
+    border-radius: 50%;
+}
+
+.small-icon2 {
+    width: 25px;
+    height: 25px;
+}
+
+.section6 {
+    padding-top: 80px;
+    padding-bottom: 200px;
+}
+
+.h1 {
+    margin-left: 80px;
+    padding-bottom: 70px;
+    width: 461px;
+}
+
+.sextotitulo {
+    font-size: 25px;
+}
+
+.i1 {
+    display: flex;
+    gap: 90px;
+    border-radius: 15px;
+    margin-left: 80px;
+    padding-top: 20px;
+    padding-bottom: 60px;
+    background: rgba(34, 34, 34, 0.623);
+    width: 1050px;
+    height: 100px;
+}
+
+.sextotitulo1 {
+    width: 450px;
+    height: 50px;
+    margin-left: 50px;
+}
+
+.septimotitulo {
+    font-size: 28px;
+}
+
+.formulario1 {
+    padding-top: 50px;
+    padding-left: 25px;
+}
+
+.formulario {
+    background: white;
+    display: flex;
+    gap: 60px;
+    border-radius: 10px;
+}
+
+.email {
+    border: transparent;
+    width: 170px;
+    margin-left: 10px;
+}
+
+.email:focus {
+    outline-width: 0;
+}
+
+.continue {
+    border: transparent;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 110px;
+    height: 30px;
+    color: white;
+}
+
+.footer {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a10 {
+    padding-top: 20px;
+    width: 300px;
+}
+
+.a11 {
+    width: 150px;
+    height: 150px;
+}
+
+.a12 {
+    width: 300px;
+    height: 150px;
+}
+
+.small-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.circle-form-icon {
+    border-radius: 50%;
+    background: white;
+    padding: 16px;
+}
+
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.abajo {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    gap: 20px;
+    padding-top: 90px;
+}

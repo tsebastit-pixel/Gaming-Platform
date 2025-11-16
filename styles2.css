@@ -1,0 +1,303 @@
+body {
+    margin: 0;
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.logo {
+    font-weight: 900;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.logo1 {
+    margin-left: 40px;
+}
+
+.links {
+    margin-left: 100px;
+    color: white;
+}
+
+.links:hover {
+    cursor: pointer;
+}
+
+.contact {
+    margin-left: 50px;
+    margin-right: 30px;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 130px;
+    height: 40px;
+    color: white;
+    border: transparent;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    position: fixed;
+    background: black;
+    width: 100%;
+    z-index: 1;
+}
+
+.contenido {
+    padding-top: 180px;
+    background: linear-gradient(#000000,#271604b4);
+}
+
+.section1 {
+    display: flex;
+}
+
+.cel {
+    width: 400px;
+    height: 400px;
+    margin-left: 80px;
+}
+
+.home {
+    font-size: 12px;
+}
+
+.primertitulo {
+    font-size: 30px;
+    padding-top: 20px;
+}
+
+.boton1 {
+    margin-top: 40px;
+    border-radius: 50px;
+    background: linear-gradient(to right, #FA8305,#FB9E3C);
+    color: white;
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    border: transparent;
+}
+
+.rectangle6 {
+    padding-top: 100px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.section2 {
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+
+.segundotitulo {
+    padding-bottom: 100px;
+    padding-left: 80px;
+}
+
+.razones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.razon {
+    width: 348px;
+    height: 318px;
+    background: #1C140F;
+    border-radius: 15px;
+}
+
+.razon2 {
+    padding-top: 55px;
+    margin-left: 28px;
+    margin-right: 25px;
+}
+
+.razon3 {
+    background: #b000dc33;
+    width: 120px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.razon4 {
+    background: #271604b7;
+}
+
+.razon5 {
+    background: #00dc8b28;
+}
+
+.section3 {
+    display: flex;
+    background: #1C140F;
+    padding-top: 150px;
+    padding-left: 80px;
+}
+
+.grupo106 {
+    padding-left: 80px;
+    padding-right: 140px;
+    padding-top: 10px;
+}
+
+.tercertitulo {
+    font-size: 27px;
+    padding-top: 5px;
+    padding-bottom: 20px;
+}
+
+.section4 {
+    padding-top: 150px;
+}
+
+.Titulodel-equipo {
+    padding-left: 80px;
+}
+
+.Elequipo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.grupo104 {
+    width: 261px;
+    height: 233px;
+    background: #1C140F;
+    border-radius: 15px;
+}
+
+.imagenesdel-equipo {
+    padding-left: 78px;
+    padding-top: 25px;
+    margin-bottom: -15px;
+}
+
+.nombresdel-equipo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: -7px;
+}
+
+.section6 {
+    padding-top: 80px;
+    padding-bottom: 200px;
+}
+
+.h1 {
+    margin-left: 80px;
+    padding-bottom: 70px;
+    width: 461px;
+}
+
+.sextotitulo {
+    font-size: 25px;
+}
+
+.i1 {
+    display: flex;
+    gap: 90px;
+    border-radius: 15px;
+    margin-left: 80px;
+    padding-top: 20px;
+    padding-bottom: 60px;
+    background: rgba(37, 31, 31, 0.623);
+    width: 1050px;
+    height: 100px;
+}
+
+.sextotitulo1 {
+    width: 450px;
+    height: 50px;
+    margin-left: 50px;
+}
+
+.septimotitulo {
+    font-size: 28px;
+}
+
+.formulario1 {
+    padding-top: 50px;
+    padding-left: 25px;
+}
+
+.formulario {
+    background: white;
+    display: flex;
+    gap: 60px;
+    border-radius: 10px;
+}
+
+.email {
+    border: transparent;
+    width: 170px;
+    margin-left: 10px;
+}
+
+.email:focus {
+    outline-width: 0;
+}
+
+.continue {
+    border: transparent;
+    border-radius: 4px;
+    background: #FA9021;
+    width: 110px;
+    height: 30px;
+    color: white;
+}
+
+.footer {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a10 {
+    padding-top: 20px;
+    width: 300px;
+}
+
+.a11 {
+    width: 150px;
+    height: 150px;
+}
+
+.a12 {
+    width: 300px;
+    height: 150px;
+}
+
+.small-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.circle-form-icon {
+    border-radius: 50%;
+    background: white;
+    padding: 16px;
+}
+
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.abajo {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    gap: 20px;
+    padding-top: 90px;
+}
